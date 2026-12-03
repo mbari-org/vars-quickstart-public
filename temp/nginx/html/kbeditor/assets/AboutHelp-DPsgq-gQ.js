@@ -1,0 +1,2 @@
+import{$r as e,Ca as t,Jn as n,hr as r,qn as i}from"./index-CBd4kLBJ.js";import{n as a,t as o}from"./usePanelFactory-laVJJiG3.js";var s=t(),c=r.PANELS.ABOUT_HELP.TITLE,l=()=>{let t=n(),r=i(),{createPanelHeader:l}=o(),u=l({headerTitle:(0,s.jsx)(a,{subtitle:`Version: ${t}`,subtitleTooltip:r,title:c})});return(0,s.jsx)(e,{children:u})};export{l as default};
+//# sourceMappingURL=AboutHelp-DPsgq-gQ.js.map

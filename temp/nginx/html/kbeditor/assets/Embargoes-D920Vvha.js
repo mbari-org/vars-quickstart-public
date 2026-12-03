@@ -1,0 +1,2 @@
+import{t as e}from"./EmptyPanel-C0lnFre8.js";import{Ca as t,hr as n}from"./index-CBd4kLBJ.js";var r=t(),i=()=>(0,r.jsx)(e,{title:n.PANELS.EMBARGOES.PANEL.NAME});export{i as default};
+//# sourceMappingURL=Embargoes-D920Vvha.js.map

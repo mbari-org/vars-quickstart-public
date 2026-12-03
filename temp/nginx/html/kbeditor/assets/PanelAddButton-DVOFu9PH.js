@@ -1,0 +1,2 @@
+import{Ca as e,Qr as t,hr as n,or as r}from"./index-CBd4kLBJ.js";var i=e(),a=({onClick:e,disabled:a=!1,tooltip:o,label:s=n.BUTTON.ADD})=>{let c=(0,i.jsx)(t,{color:`primary`,disabled:a,onClick:e,variant:`contained`,children:s});return o?(0,i.jsx)(r,{title:o,placement:`bottom`,wrapper:`span`,wrapperSx:{display:`inline-flex`},children:c}):c};export{a as t};
+//# sourceMappingURL=PanelAddButton-DVOFu9PH.js.map

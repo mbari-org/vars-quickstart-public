@@ -1,0 +1,2 @@
+import{$r as e,Ca as t}from"./index-CBd4kLBJ.js";import{n,t as r}from"./usePanelFactory-laVJJiG3.js";var i=t(),a=({title:t})=>{let{createPanelHeader:a}=r(),o=a({headerTitle:(0,i.jsx)(n,{title:t})});return(0,i.jsx)(e,{children:o})};export{a as t};
+//# sourceMappingURL=EmptyPanel-C0lnFre8.js.map

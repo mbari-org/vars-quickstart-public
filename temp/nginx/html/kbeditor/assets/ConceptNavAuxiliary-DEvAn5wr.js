@@ -1,0 +1,2 @@
+import{$r as e,Ca as t,b as n,hr as r}from"./index-CBd4kLBJ.js";import{n as i}from"./ConceptSelect-CzOApO1S.js";var a=t(),o=({concepts:t})=>(0,a.jsx)(i,{label:r.CONCEPT.SELECT.CONCEPT,components:[null,(0,a.jsx)(e,{sx:{width:`100%`,display:`flex`,justifyContent:`flex-end`},children:(0,a.jsx)(n,{history:t})},`nav-history-links`)]});export{o as t};
+//# sourceMappingURL=ConceptNavAuxiliary-DEvAn5wr.js.map
