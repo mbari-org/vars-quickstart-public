@@ -1,0 +1,2 @@
+import{Ta as e,Yr as r}from"./index-BK_H56ZG.js";import{n,t}from"./usePanelFactory-tdjxOS2s.js";var i=e(),a=({title:e})=>{let{createPanelHeader:a}=t(),o=a({headerTitle:i.jsx(n,{title:e})});return i.jsx(r,{children:o})};export{a as t};
+//# sourceMappingURL=EmptyPanel-CWVTn1nU.js.map

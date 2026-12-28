@@ -1,0 +1,2 @@
+import{t}from"./EmptyPanel-CWVTn1nU.js";import{Ta as e,hr as n}from"./index-BK_H56ZG.js";var r=e(),i=()=>r.jsx(t,{title:n.PANELS.NOTES.PANEL.NAME});export{i as default};
+//# sourceMappingURL=Notes-DF_isqNR.js.map

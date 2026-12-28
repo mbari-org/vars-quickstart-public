@@ -1,0 +1,2 @@
+import{Ta as e,Yr as t,hr as i,x as r}from"./index-BK_H56ZG.js";import{n}from"./ConceptSelect-D8ote4Dk.js";var a=e(),o=({concepts:e})=>a.jsx(n,{label:i.CONCEPT.SELECT.CONCEPT,components:[null,a.jsx(t,{sx:{width:`100%`,display:`flex`,justifyContent:`flex-end`},children:a.jsx(r,{history:e})},`nav-history-links`)]});export{o as t};
+//# sourceMappingURL=ConceptNavAuxiliary-BkfQ7lqx.js.map

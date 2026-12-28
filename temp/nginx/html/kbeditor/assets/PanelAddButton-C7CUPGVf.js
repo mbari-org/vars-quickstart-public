@@ -1,0 +1,2 @@
+import{Jr as e,Ta as t,hr as n,or as r}from"./index-BK_H56ZG.js";var i=t(),a=({onClick:t,disabled:a=!1,tooltip:o,label:s=n.BUTTON.ADD})=>{let c=i.jsx(e,{color:`primary`,disabled:a,onClick:t,variant:`contained`,children:s});return o?i.jsx(r,{title:o,placement:`bottom`,wrapper:`span`,wrapperSx:{display:`inline-flex`},children:c}):c};export{a as t};
+//# sourceMappingURL=PanelAddButton-C7CUPGVf.js.map

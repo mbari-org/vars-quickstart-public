@@ -1,0 +1,2 @@
+import{Jn as e,Ta as o,Yr as a,hr as r,qn as i}from"./index-BK_H56ZG.js";import{n,t}from"./usePanelFactory-tdjxOS2s.js";var s=o(),c=r.PANELS.ABOUT_HELP.TITLE,l=()=>{let o=e(),r=i(),{createPanelHeader:l}=t(),u=l({headerTitle:s.jsx(n,{subtitle:`Version: ${o}`,subtitleTooltip:r,title:c})});return s.jsx(a,{children:u})};export{l as default};
+//# sourceMappingURL=AboutHelp-DBgn6m7k.js.map
